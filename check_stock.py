@@ -7,7 +7,6 @@ import urllib.request
 from playwright.sync_api import sync_playwright
 
 URLS = {
-    "hmtwatches.store": "https://www.hmtwatches.store/product/b8fbabdb-a49d-4e5d-92c6-71eda34c9382",
     "hmtwatches.in": "https://www.hmtwatches.in/product-154-hmt-stellar-dass-04-turquoise-blue",
 }
 PRODUCT = re.compile(r"DASS\s*-?\s*04", re.I)
